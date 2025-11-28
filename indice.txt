@@ -2,5 +2,7 @@ Capitulo 1: Introduccion a Git
 Aqui sabremos comados basicos de git
 Capitulo 2: Flujo de trabajo Básico
 Si
-Capitulo 3: Repositorios remotos
+Capitulo 3: Gestion de Ramas
+Aprende a crear ramas
+Capitulo 4: Repositorios remotos
 Implementaremos GitHub
