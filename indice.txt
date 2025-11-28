@@ -6,3 +6,5 @@ Capitulo 3: Gestion de Ramas
 Aprende a crear ramas
 Capitulo 4: Repositorios remotos
 Implementaremos GitHub
+Capitulo 5: Conceptos avanzados
+No
