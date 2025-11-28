@@ -1,0 +1,6 @@
+Capitulo 1: Introduccion a Git
+Aqui sabremos comados basicos de git
+Capitulo 2: Flujo de trabajo Básico
+Si
+Capitulo 3: Repositorios remotos
+Implementaremos GitHub
